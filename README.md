@@ -1,8 +1,14 @@
-# SyncRenderer
+# SyncRenderer — HDR10 and 10-bit SDR for MPC-HC
 
-**Independent source modification for MPC-HC on Windows x64 � 14 December 2026**
+**Independent source modification for MPC-HC on Windows x64 · 14 December 2026**
 
 SyncRenderer contributors modified the MPC-HC video renderer, decoder integration, file selection and build configuration. The player selects a rendering path for each local file and supports compatible 10-bit SDR inputs. For compatible PQ sources it can use decoded dynamic metadata to produce HDR10 output. See [NOTICES.md](NOTICES.md) for implementation references and limitations.
+
+## Motion smoothness and frame synchronization
+
+This independent GothSync / Sync Renderer modification aims to preserve the original frame scheduling and cinematic motion while adding modern HDR10 presentation through Direct3D 11 and DXGI. It does not generate interpolated frames. Compatibility and objective frame-pacing equivalence require further testing.
+
+Project website (once GitHub Pages is enabled): https://killena.github.io/SyncRenderer/
 
 ## License
 
